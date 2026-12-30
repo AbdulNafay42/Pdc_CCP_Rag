@@ -6,3 +6,5 @@ python-docx
 groq
 python-dotenv
 streamlit
+fpdf2
+markdown

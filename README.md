@@ -26,6 +26,7 @@ copy .env.example .env      # then add your Groq API key to .env
 | `ingest.py` | Read, chunk and embed documents |
 | `rag.py` | Retrieve passages and generate answers |
 | `app.py` | Chat interface |
+| `pdf_export.py`, `fonts/` | PDF download of the chat |
 | `evaluate.py`, `questions.csv`, `hard_questions.csv` | Testing |
 | `tune.py` | Tuning experiments |
 
