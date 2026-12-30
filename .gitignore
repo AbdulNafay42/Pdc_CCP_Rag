@@ -3,5 +3,4 @@
 __pycache__/
 chroma_db/
 results.csv
-data/
-*.docx
+PDC_RAG_Report.docx

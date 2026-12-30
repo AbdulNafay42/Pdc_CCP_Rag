@@ -1,0 +1,5 @@
+Lecture 9-B, slide 4. Parallel Merge Sort example. Work is assigned to processors organized in a tree. Unsorted list: 4 2 7 8 5 1 3 6, using processors P0 to P7. Divide phase: [4 2 7 8] on P0 and [5 1 3 6] on P4; then [4 2] on P0, [7 8] on P2, [5 1] on P4, [3 6] on P6; then one element on each of P0 to P7. Merge phase: [2 4] [7 8] [1 5] [3 6] on P0, P2, P4, P6; then [2 4 7 8] on P0 and [1 3 5 6] on P4; finally sorted list 1 2 3 4 5 6 7 8 on P0.
+
+Lecture 9-B, slide 6. Solved Example 1, Quick Sort (the diagram is titled Sequential Quick Sort). List: 9 6 3 7 2 12 5 1, first pivot 6. Partition into [3 2 5 1] and [6 9 7 12]. Next pivots are 3 and 9, giving [2 1], [3 5], [6 7], [9 12]. Sorted list: 1 2 3 5 6 7 9 12.
+
+Lecture 9-B, slide 7. Solved Example 2, Quick Sort using the last element as pivot. Array: 20 2 9 7 12 15 1 6 8, pivot 8. Elements less than 8: [2 7 1 6]. Elements greater than or equal to 8: [15 9 20 12]. Left side pivot 6 gives [2 1] and [7]. Right side pivot 12 gives [9] and [15 20]. [2 1] splits with pivot 1 into 1 and 2; [15 20] splits with pivot 20 into 15 and 20. Sorted: 1 2 6 7 8 9 12 15 20.
