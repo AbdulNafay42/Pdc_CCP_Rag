@@ -1,0 +1,33 @@
+question,expected_keyword
+What is parallel search?,parallel search
+Why should we parallelize searching?,search
+What is data parallelism?,data parallelism
+What is task parallelism?,task parallelism
+What is hybrid parallelism?,hybrid
+Why use parallel algorithms?,scalability
+How does parallel linear search work?,linear search
+What happens when one processor finds the target?,stop
+"In the array 12, 7, 45, 23, 56, 89, 14, 32, which processor finds 45?",p1
+What is parallel sorting?,sorting
+Why should sorting be parallelized?,sorting
+What are comparison-based parallel sorting algorithms?,bitonic
+What are non-comparison-based sorting algorithms?,radix
+Which sorting algorithm suits GPU systems?,radix
+Which sorting algorithm suits massive datasets in clusters?,sample sort
+What is the time complexity of parallel merge sort?,log
+How does parallel quicksort work?,pivot
+"Sort 38, 15, 27, 6, 44, 9, 12, 51 using parallel merge sort on 4 processors",38
+How do you calculate speedup?,speedup
+How do you calculate efficiency?,efficiency
+Who won the last football World Cup?,
+How do I cook biryani?,
+What is the capital of France?,
+How do I fix a flat bicycle tyre?,
+Write a poem about the sea,
+What does Amdahl's law state?,amdahl
+What is the difference between synchronous and asynchronous execution?,asynchronous
+What is synchronization?,synchroni
+How does server-client communication work?,server
+What is a thread?,thread
+What is the roofline model?,roofline
+How is average memory access time calculated?,amat
