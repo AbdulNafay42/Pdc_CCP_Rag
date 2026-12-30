@@ -2,11 +2,28 @@
 import streamlit as st
 
 import config
+import ingest
 import rag
 
 st.set_page_config(page_title="PDC Study Assistant")
 st.title("PDC Study Assistant")
 st.caption(f"Ask about {config.TOPIC}. Answers come from the course material.")
+
+
+@st.cache_resource(show_spinner="Indexing the course material (first run only)...")
+def build_index():
+    """A fresh deployment has no index yet, so build it from data/."""
+    if not config.DB_DIR.exists():
+        if not any(p.is_file() for p in config.DATA_DIR.rglob("*")):
+            raise RuntimeError("No course material found in data/.")
+        ingest.main()
+
+
+try:
+    build_index()
+except Exception as error:
+    st.error(f"Setup failed: {error}")
+    st.stop()
 
 if "messages" not in st.session_state:
     st.session_state.messages = []

@@ -30,3 +30,10 @@ copy .env.example .env      # then add your Groq API key to .env
 | `tune.py` | Tuning experiments |
 
 Scanned PDFs contain no extractable text and need OCR first.
+
+## Deploy on Streamlit Community Cloud
+
+1. Sign in at https://share.streamlit.io with GitHub and choose **Create app**.
+2. Select this repository, branch `main`, main file `app.py`.
+3. Under **Advanced settings**, add the secret `GROQ_API_KEY = "your key"`.
+4. The repository (or the server) must contain the course files in `data/`.
