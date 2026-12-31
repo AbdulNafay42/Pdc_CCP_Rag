@@ -1,5 +1,7 @@
 # RAG-Based Study Assistant for Parallel and Distributed Computing
 
+**Live app:** https://pdcproject.streamlit.app/
+
 ## Setup
 
 ```powershell
